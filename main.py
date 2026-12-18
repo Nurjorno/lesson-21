@@ -102,3 +102,4 @@ while True:
                 print("Такого пункта нет!")
         except ValueError:         
             print("Вводите только числа!")      
+print("Как вам приложение?")
