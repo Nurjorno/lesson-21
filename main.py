@@ -103,4 +103,5 @@ while True:
         except ValueError:         
             print("Вводите только числа!")      
 
-print("Какого вам приложение?")
+print("Как вам код?")
+
